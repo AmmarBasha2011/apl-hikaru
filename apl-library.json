@@ -1,0 +1,20 @@
+{
+  "name": "hikaru",
+  "package": "hikaru-core",
+  "version": "1.0.0",
+  "title": "مكتبة hikaru للغة APL",
+  "description": "مكتبة hikaru للغة APL. كلمات عربية للغة APL تلف حزمة hikaru.",
+  "entry": "hikaru_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "hikaru-core"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "hikaru"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-hikaru"
+}
